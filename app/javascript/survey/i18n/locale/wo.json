@@ -1,0 +1,19 @@
+{
+  "SURVEY": {
+    "DESCRIPTION": "Cher client, joxal nu sa xalaat ci waxtaan bi nga amoon ak {inboxName}.",
+    "RATING": {
+      "LABEL": "Lim waxtaan bi",
+      "SUCCESS_MESSAGE": "Jërëjëf ci sa lim bi"
+    },
+    "FEEDBACK": {
+      "LABEL": "Am nga lu bëgg wax?",
+      "PLACEHOLDER": "Sa xalaat (soxlawul)",
+      "BUTTON_TEXT": "Yonnee sa xalaat"
+    },
+    "API": {
+      "SUCCESS_MESSAGE": "Enquête bi yeesal na ci jafe",
+      "ERROR_MESSAGE": "Njuumte am na"
+    }
+  },
+  "POWERED_BY": "Jëm ci Gaynde Chat"
+}

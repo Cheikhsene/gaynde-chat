@@ -1,0 +1,12 @@
+{
+  "GENERAL": {
+    "SHOWING_RESULTS": "Wone {firstIndex}-{lastIndex} ci {totalCount} yi",
+    "PHONE_INPUT": {
+      "PLACEHOLDER": "Wut",
+      "EMPTY_STATE": "Dara gisul ci"
+    },
+    "CLOSE": "Tëj",
+    "BETA": "Beta",
+    "BETA_DESCRIPTION": "Fonctionnalit\u00e9 bii ci beta la, mën na soppi bu nu ko yequsi."
+  }
+}

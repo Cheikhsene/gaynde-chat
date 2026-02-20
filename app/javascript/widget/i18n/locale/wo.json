@@ -1,0 +1,153 @@
+{
+  "COMPONENTS": {
+    "FILE_BUBBLE": {
+      "DOWNLOAD": "Waccal",
+      "UPLOADING": "Yonneel..."
+    },
+    "FORM_BUBBLE": {
+      "SUBMIT": "Yonnee"
+    },
+    "MESSAGE_BUBBLE": {
+      "RETRY": "Yonnee bataaxal bi kenn",
+      "ERROR_MESSAGE": "Yonnee bi doxul, jeemal"
+    }
+  },
+  "THUMBNAIL": {
+    "AUTHOR": {
+      "NOT_AVAILABLE": "Amul ci"
+    }
+  },
+  "TEAM_AVAILABILITY": {
+    "ONLINE": "Ni nu nekk ci biir",
+    "OFFLINE": "Ni nu weesu nanu ci saa sii",
+    "BACK_AS_SOON_AS_POSSIBLE": "Di nanu dellu ci gaaw"
+  },
+  "REPLY_TIME": {
+    "IN_A_FEW_MINUTES": "Tontu ci ay minute yu ndaw",
+    "IN_A_FEW_HOURS": "Tontu ci ay waxtu yu ndaw",
+    "IN_A_DAY": "Tontu ci benn bës",
+    "BACK_IN_HOURS": "Di nanu dellu ci {n} waxtu | Di nanu dellu ci {n} waxtu",
+    "BACK_IN_MINUTES": "Di nanu dellu ci {time} minute",
+    "BACK_AT_TIME": "Di nanu dellu ci {time}",
+    "BACK_ON_DAY": "Di nanu dellu {day}",
+    "BACK_TOMORROW": "Di nanu dellu suba",
+    "BACK_IN_SOME_TIME": "Di nanu dellu ci tuuti"
+  },
+  "DAY_NAMES": {
+    "SUNDAY": "Dibéer",
+    "MONDAY": "Altine",
+    "TUESDAY": "Talaata",
+    "WEDNESDAY": "Allarba",
+    "THURSDAY": "Alxames",
+    "FRIDAY": "Ajjuma",
+    "SATURDAY": "Gaawu"
+  },
+  "START_CONVERSATION": "Taambalee ab waxtaan",
+  "END_CONVERSATION": "Jeexal waxtaan bi",
+  "CONTINUE_CONVERSATION": "Kontine waxtaan bi",
+  "YOU": "Yow",
+  "START_NEW_CONVERSATION": "Taambalee ab waxtaan bu bees",
+  "VIEW_UNREAD_MESSAGES": "Am nga bataaxal yu jàngul",
+  "UNREAD_VIEW": {
+    "VIEW_MESSAGES_BUTTON": "Xool bataaxal yu bees yi",
+    "CLOSE_MESSAGES_BUTTON": "Tëj",
+    "COMPANY_FROM": "jëm ci",
+    "BOT": "Bot"
+  },
+  "BUBBLE": {
+    "LABEL": "Waxtaan ak nun"
+  },
+  "POWERED_BY": "Jëm ci Gaynde Chat",
+  "EMAIL_PLACEHOLDER": "Bindu sa email",
+  "CHAT_PLACEHOLDER": "Bind ab bataaxal",
+  "TODAY": "Tey",
+  "YESTERDAY": "Démb",
+  "PRE_CHAT_FORM": {
+    "FIELDS": {
+      "FULL_NAME": {
+        "LABEL": "Tur bu mat",
+        "PLACEHOLDER": "Bindu sa tur bu mat",
+        "REQUIRED_ERROR": "Tur bu mat dafa soxla"
+      },
+      "EMAIL_ADDRESS": {
+        "LABEL": "Email",
+        "PLACEHOLDER": "Bindu sa email",
+        "REQUIRED_ERROR": "Email dafa soxla",
+        "VALID_ERROR": "Jox ab email bu baax"
+      },
+      "PHONE_NUMBER": {
+        "LABEL": "Nimero telefon",
+        "PLACEHOLDER": "Bindu sa nimero telefon",
+        "REQUIRED_ERROR": "Nimero telefon dafa soxla",
+        "DIAL_CODE_VALID_ERROR": "Tànnal kòodu réew",
+        "VALID_ERROR": "Jox ab nimero telefon bu baax",
+        "DROPDOWN_EMPTY": "Dara gisul ci",
+        "DROPDOWN_SEARCH": "Wut réew"
+      },
+      "MESSAGE": {
+        "LABEL": "Bataaxal",
+        "PLACEHOLDER": "Bindu sa bataaxal",
+        "ERROR": "Bataaxal bi gàtt lool"
+      }
+    },
+    "CAMPAIGN_HEADER": "Joxal sa tur ak sa email laata ngay taambalee waxtaan bi",
+    "IS_REQUIRED": "dafa soxla",
+    "REQUIRED": "Soxla",
+    "REGEX_ERROR": "Jox ab njëlbéen bu baax"
+  },
+  "FILE_SIZE_LIMIT": "Dossier bi rëy na lool, limit bi {MAXIMUM_FILE_UPLOAD_SIZE} la",
+  "CHAT_FORM": {
+    "INVALID": {
+      "FIELD": "Barab bu baaxul"
+    }
+  },
+  "EMOJI": {
+    "PLACEHOLDER": "Wut emoji",
+    "NOT_FOUND": "Benn emoji gisul ci",
+    "ARIA_LABEL": "Emoji picker"
+  },
+  "CSAT": {
+    "TITLE": "Lim waxtaan bi",
+    "SUBMITTED_TITLE": "Jërëjëf ci sa lim bi",
+    "PLACEHOLDER": "Waxal nu lu yépp..."
+  },
+  "EMAIL_TRANSCRIPT": {
+    "BUTTON_TEXT": "Laaj transcript waxtaan bi",
+    "SEND_EMAIL_SUCCESS": "Transcript bi yonnee na ci jafe",
+    "SEND_EMAIL_ERROR": "Njuumte am na, jeemal"
+  },
+  "INTEGRATIONS": {
+    "DYTE": {
+      "CLICK_HERE_TO_JOIN": "Cuqal fii ngir dugg",
+      "LEAVE_THE_ROOM": "Génn ci appel bi"
+    }
+  },
+  "PORTAL": {
+    "POPULAR_ARTICLES": "Xebaar yi gëna xam",
+    "VIEW_ALL_ARTICLES": "Xool xebaar yépp",
+    "IFRAME_LOAD_ERROR": "Njuumte am na bu yàgg xebaar bi, jeemal."
+  },
+  "ATTACHMENTS": {
+    "image": {
+      "CONTENT": "Nataal"
+    },
+    "audio": {
+      "CONTENT": "Baat"
+    },
+    "video": {
+      "CONTENT": "Video"
+    },
+    "file": {
+      "CONTENT": "Dossier"
+    },
+    "location": {
+      "CONTENT": "Bërëb"
+    },
+    "fallback": {
+      "CONTENT": "URL benn"
+    }
+  },
+  "FOOTER_REPLY_TO": {
+    "REPLY_TO": "Tontu:"
+  }
+}

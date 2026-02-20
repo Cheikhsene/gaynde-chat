@@ -1,0 +1,41 @@
+{
+  "LOGIN": {
+    "TITLE": "Jot sa bopp ci Gaynde Chat",
+    "EMAIL": {
+      "LABEL": "Email",
+      "PLACEHOLDER": "Bindu sa email",
+      "ERROR": "Jox ab email bu baax"
+    },
+    "PASSWORD": {
+      "LABEL": "Caabi",
+      "PLACEHOLDER": "Bindu sa caabi"
+    },
+    "API": {
+      "SUCCESS_MESSAGE": "Dugg bi jafe na",
+      "ERROR_MESSAGE": "Munu ko jottali ak serveur bi, jeemal ca kanam",
+      "UNAUTH": "Tur walla caabi yanook. Jeemal."
+    },
+    "OAUTH": {
+      "GOOGLE_LOGIN": "Dugg ak Google",
+      "BUSINESS_ACCOUNTS_ONLY": "Joxal sa email bu liggey",
+      "NO_ACCOUNT_FOUND": "Gisu nu benn compte bu nekk ak sa email bi."
+    },
+    "FORGOT_PASSWORD": "Fattee sa caabi?",
+    "CREATE_NEW_ACCOUNT": "Sorlu beneen compte",
+    "SUBMIT": "Dugg",
+    "SAML": {
+      "LABEL": "Dugg ak SSO",
+      "TITLE": "Taambalee Single Sign-on (SSO)",
+      "SUBTITLE": "Bindu sa email bu liggey ngir dugg ci sa entreprise",
+      "BACK_TO_LOGIN": "Dugg ak caabi",
+      "WORK_EMAIL": {
+        "LABEL": "Email bu liggey",
+        "PLACEHOLDER": "Bindu sa email bu liggey"
+      },
+      "SUBMIT": "Kontine ak SSO",
+      "API": {
+        "ERROR_MESSAGE": "Dugg bi SSO doxul. Saytul sa informations te jeemal."
+      }
+    }
+  }
+}

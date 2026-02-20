@@ -1,0 +1,431 @@
+#Files in the config/locales directory are used for internationalization
+#and are automatically loaded by Rails. If you want to use locales other
+#than English, add the necessary files in this directory.
+#To use the locales, use `I18n.t`:
+#I18n.t 'hello'
+#In views, this is aliased to just `t`:
+#<%= t('hello') %>
+#To use a different locale, set it with `I18n.locale`:
+#I18n.locale = :wo
+#This would use the information in config/locales/wo.yml.
+wo:
+  hello: 'Na nga def'
+  inbox:
+    reauthorization:
+      success: 'Channel bi yeesal na ci jafe'
+      not_required: 'Yeesal soxlawul ci boîte bi'
+      invalid_channel: 'Xeeti channel bu baaxul ngir yeesal'
+  auth:
+    saml:
+      invalid_email: 'Joxal ab email bu baax'
+      authentication_failed: 'Dugg bi doxul. Saytul sa informations te jeemal.'
+  messages:
+    reset_password_success: Laaj bi ngir soppi caabi bi jafe na. Xoolal sa email.
+    reset_password_failure: Gisu nu kenn ku nekk ak email bii.
+    reset_password_saml_user: Compte bii SAML la jëfandikoo. Soppi caabi mënu la. Waxal ak sa admin.
+    login_saml_user: Compte bii SAML la jëfandikoo. Duggal ci sa fournisseur SAML.
+    saml_not_available: SAML amul ci installation bii.
+    inbox_deletetion_response: Sa laaj bi ngir far boîte bi di na traiter ci tuuti.
+  errors:
+    validations:
+      presence: Mënul a nekk ku amul
+    webhook:
+      invalid: Événements yu baaxul
+    signup:
+      disposable_email: Nu sàkku la ak email yu fàsee
+      blocked_domain: Domaine bii sàkkuwul. Bëgg nga ndimbal, waxal ak support.
+      invalid_email: Email bi baaxul
+      email_already_exists: 'Sorlu nga ci %{email}'
+      invalid_params: 'Baaxul, saytul paramètres yi te jeemal'
+      failed: Sorlu bi doxul
+    assignment_policy:
+      not_found: Politique bu gisul
+    attachments:
+      invalid: Pièce jointe bu baaxul
+    saml:
+      feature_not_enabled: SAML amul ci compte bii
+      sso_not_enabled: SAML SSO amul ci installation bii
+    data_import:
+      data_type:
+        invalid: Xeeti données bu baaxul
+    contacts:
+      import:
+        failed: Dossier bi amul dara
+      export:
+        success: Di nu la xamal bu dossier bi pret.
+      email:
+        invalid: Email bu baaxul
+      phone_number:
+        invalid: Wàrr na nekk ci format e164
+    companies:
+      domain:
+        invalid: Wàrr na nekk ab domaine bu baax
+      search:
+        query_missing: Joxal lu ngay wut ak paramètre q
+    messages:
+      search:
+        time_range_limit_exceeded: 'Wut bi dafa nekk ci %{days} fan yi mujj'
+    categories:
+      locale:
+        unique: Wàrr na nekk bu nekk benn ci catégorie ak portail bi
+    dyte:
+      invalid_message_type: 'Xeeti bataaxal bu baaxul. Jëf bii sàkkuwul'
+    slack:
+      invalid_channel_id: 'Canal Slack bu baaxul. Jeemal'
+    whatsapp:
+      token_exchange_failed: 'Mënu ko jëlee code bi ngir access token. Jeemal.'
+      invalid_token_permissions: 'Access token bi amul ay droit yu soxla ngir WhatsApp.'
+      phone_info_fetch_failed: 'Mënu ko jëlee informations telefon bi. Jeemal.'
+      phone_number_already_exists: 'Canal bi am na ba noppi ngir nimero bii: %{phone_number}'
+      reauthorization:
+        generic: 'Mënu ko yeesal WhatsApp. Jeemal.'
+        not_supported: 'Yeesal sàkkuwul ngir xeeti canal WhatsApp bii.'
+    inboxes:
+      imap:
+        socket_error: Saytul connexion bi ak adresse IMAP bi te jeemal.
+        no_response_error: Saytul identifiants IMAP yi te jeemal.
+        host_unreachable_error: Hôte bi gisul, saytul adresse IMAP bi, port IMAP bi te jeemal.
+        connection_timed_out_error: Connexion bi jeexe na ngir %{address}:%{port}
+        connection_closed_error: Connexion bi tëj na.
+      validations:
+        name: 'wàrrut a door walla jeex ak symboles, te wàrrut a am ay caractères bii: "< > / \ @".'
+    custom_filters:
+      number_of_records: Limite bi atteint na. Maximum filtres personnalisés yi 1000 la ngir ab jëfandikukat.
+      invalid_attribute: Clé bu baaxul - [%{key}]. Clé bi wàrr na nekk ci [%{allowed_keys}] walla ab attribut personnalisé.
+      invalid_operator: Opérateur bu baaxul. Opérateurs yi sàkkuwaat ngir %{attribute_name} mooy [%{allowed_keys}].
+      invalid_query_operator: Opérateur query bi wàrr na nekk "AND" walla "OR".
+      invalid_value: Valeur bu baaxul. Valeurs yi jox ngir %{attribute_name} baaxu nañu
+    custom_attribute_definition:
+      key_conflict: Clé bii sàkkuwul ndax mën na gënal ak attributs par défaut yi.
+    mfa:
+      already_enabled: MFA tambali na ba noppi
+      not_enabled: MFA tambali wul
+      invalid_code: Code bu baaxul
+      invalid_backup_code: Code backup bu baaxul
+      invalid_token: Token MFA bu baaxul walla bu jeexe
+      invalid_credentials: Informations walla code bu baaxul
+      feature_unavailable: MFA amul ci. Joxal clés de chiffrement.
+    topup:
+      credits_required: Montant crédits yi dafa soxla
+      invalid_credits: Montant crédits bu baaxul
+      invalid_option: Option topup bu baaxul
+      plan_not_eligible: Topup yi nekk na ci plans payants rekk. Yeesal sa plan.
+      stripe_customer_not_configured: Stripe customer configuration amul
+      no_payment_method: Benn moyen de paiement gisul. Joxal ab moyen de paiement.
+  profile:
+    mfa:
+      enabled: MFA tambali na ci jafe
+      disabled: MFA tëj na ci jafe
+    account_saml_settings:
+      invalid_certificate: wàrr na nekk ab certificat X.509 bu baax ci format PEM
+  reports:
+    period: Période rapport %{since} ba %{until}
+    utc_warning: Rapport bi ci fuseau horaire UTC la
+    agent_csv:
+      agent_name: Turu agent bi
+      conversations_count: Waxtaan yi assigné
+      avg_first_response_time: Jamono moyen ngir tontu bi njëk
+      avg_resolution_time: Jamono moyen ngir régler
+      resolution_count: Limu résolutions
+      avg_customer_waiting_time: Jamono moyen bu client bi xaar
+    inbox_csv:
+      inbox_name: Turu boîte bi
+      inbox_type: Xeeti boîte bi
+      conversations_count: Limu waxtaan yi
+      avg_first_response_time: Jamono moyen ngir tontu bi njëk
+      avg_resolution_time: Jamono moyen ngir régler
+    label_csv:
+      label_title: Étiquette
+      conversations_count: Limu waxtaan yi
+      avg_first_response_time: Jamono moyen ngir tontu bi njëk
+      avg_resolution_time: Jamono moyen ngir régler
+      avg_reply_time: Jamono moyen ngir tontu
+      resolution_count: Limu résolutions
+    team_csv:
+      team_name: Turu ekip bi
+      conversations_count: Limu waxtaan yi
+      avg_first_response_time: Jamono moyen ngir tontu bi njëk
+      avg_resolution_time: Jamono moyen ngir régler
+      resolution_count: Limu résolutions
+      avg_customer_waiting_time: Jamono moyen bu client bi xaar
+    conversation_traffic_csv:
+      timezone: Fuseau horaire
+    sla_csv:
+      conversation_id: ID waxtaan bi
+      sla_policy_breached: Politique SLA
+      assignee: Responsable
+      team: Ekip yi
+      inbox: Boîte de réception
+      labels: Étiquettes
+      conversation_link: Lien waxtaan bi
+      breached_events: Événements yu dëpp
+    default_group_by: fan
+    csat:
+      headers:
+        contact_name: Turu contact bi
+        contact_email_address: Email contact bi
+        contact_phone_number: Nimero telefon contact bi
+        link_to_the_conversation: Lien waxtaan bi
+        agent_name: Turu agent bi
+        rating: Lim
+        feedback: Xalaat
+        recorded_at: Bisu enregistrement
+  notifications:
+    notification_title:
+      conversation_creation: 'Waxtaan (#%{display_id}) sorlu na ci %{inbox_name}'
+      conversation_assignment: 'Waxtaan (#%{display_id}) assigné na ci yow'
+      assigned_conversation_new_message: 'Bataaxal bu bees am na ci waxtaan (#%{display_id})'
+      conversation_mention: 'Tudd nañu la ci waxtaan (#%{display_id})'
+      sla_missed_first_response: 'SLA tontu bi njëk dëpp na ci waxtaan (#%{display_id})'
+      sla_missed_next_response: 'SLA tontu bi ci topp dëpp na ci waxtaan (#%{display_id})'
+      sla_missed_resolution: 'SLA résolution dëpp na ci waxtaan (#%{display_id})'
+    attachment: 'Pièce jointe'
+    no_content: 'Amul contenu'
+  conversations:
+    captain:
+      handoff: 'Yonnee ci beneen agent ngir ndimbal.'
+    messages:
+      instagram_story_content: '%{story_sender} tudd na la ci story bi: '
+      instagram_deleted_story_content: Story bii amul ci.
+      instagram_shared_story_content: 'Story bu bokk'
+      instagram_shared_post_content: 'Post bu bokk'
+      deleted: Bataaxal bii far nañu ko
+      whatsapp:
+        list_button_label: 'Tànnal ab lëkk'
+      delivery_status:
+        error_code: "Code d'erreur: %{error_code}"
+    activity:
+      captain:
+        resolved: 'Waxtaan bi tëj na %{user_name} ndax amul activité'
+        open: 'Waxtaan bi ubbi na %{user_name}'
+      agent_bot:
+        error_moved_to_open: 'Waxtaan bi ubbi na ndax njuumte ak agent bot bi.'
+      status:
+        resolved: 'Waxtaan bi tëj na %{user_name}'
+        contact_resolved: 'Waxtaan bi tëj na %{contact_name}'
+        open: 'Waxtaan bi ubbi na %{user_name}'
+        pending: 'Waxtaan bi nekk na ci xaar %{user_name}'
+        snoozed: 'Waxtaan bi reporté na %{user_name}'
+        auto_resolved_days: "Waxtaan bi tëj na ndax %{count} fan yu amul activité"
+        auto_resolved_hours: "Waxtaan bi tëj na ndax %{count} waxtu yu amul activité"
+        auto_resolved_minutes: "Waxtaan bi tëj na ndax %{count} minute yu amul activité"
+        system_auto_open: Système bi ubbi na waxtaan bi ndax bataaxal bu bees dugg na.
+      priority:
+        added: '%{user_name} tabb na priorité bi ci %{new_priority}'
+        updated: '%{user_name} soppi na priorité bi dale %{old_priority} ba %{new_priority}'
+        removed: '%{user_name} far na priorité bi'
+      assignee:
+        self_assigned: "%{user_name} assigné na boppam ci waxtaan bii"
+        assigned: 'Assigné ci %{assignee_name} %{user_name}'
+        removed: 'Responsable bi far na %{user_name}'
+      team:
+        assigned: 'Assigné ci %{team_name} %{user_name}'
+        assigned_with_assignee: 'Assigné ci %{assignee_name} jëm ci %{team_name} %{user_name}'
+        removed: 'Far ci %{team_name} %{user_name}'
+      labels:
+        added: '%{user_name} yokk na %{labels}'
+        removed: '%{user_name} far na %{labels}'
+      sla:
+        added: '%{user_name} yokk na politique SLA %{sla_name}'
+        removed: '%{user_name} far na politique SLA %{sla_name}'
+      linear:
+        issue_created: 'Issue Linear %{issue_id} sorlu na %{user_name}'
+        issue_linked: 'Issue Linear %{issue_id} lier na %{user_name}'
+        issue_unlinked: 'Issue Linear %{issue_id} far lien bi %{user_name}'
+      csat:
+        not_sent_due_to_messaging_window: 'Enquête CSAT yonnewul ndax limite bataaxal yi génn'
+      auto_resolve:
+        not_sent_due_to_messaging_window: 'Bataaxal auto-resolve yonnewul ndax limite bataaxal yi génn'
+      muted: '%{user_name} tëj na baat waxtaan bi'
+      unmuted: '%{user_name} ubbi na baat waxtaan bi'
+      auto_resolution_message: 'Tëj nanu waxtaan bi ndax amul activité. Taambaleel ab waxtaan bu bees su la soxla ndimbal.'
+    templates:
+      greeting_message_body: '%{account_name} di na tontu ci ay waxtu yu ndaw.'
+      ways_to_reach_you_message_body: "Joxal ekip bi ab yoon ngir la jottali."
+      email_input_box_message_body: 'Jël notifications ci email'
+      csat_input_message_body: 'Limul waxtaan bi'
+    reply:
+      email:
+        header:
+          notifications: 'Notifications'
+          from_with_name: '%{assignee_name} dale %{inbox_name} <%{from_email}>'
+          reply_with_name: '%{assignee_name} dale %{inbox_name} <reply+%{reply_email}>'
+          friendly_name: '%{sender_name} dale %{business_name} <%{from_email}>'
+          professional_name: '%{business_name} <%{from_email}>'
+      channel_email:
+        header:
+          reply_with_name: '%{assignee_name} dale %{inbox_name} <%{from_email}>'
+          reply_with_inbox_name: '%{inbox_name} <%{from_email}>'
+      email_subject: 'Bataaxal yu bees ci waxtaan bii'
+      transcript_subject: 'Transcript waxtaan bi'
+    survey:
+      response: 'Jërëjëf ci sa lim, %{link}'
+  contacts:
+    online:
+      delete: '%{contact_name} ci biir la, jeemal ca kanam'
+  integration_apps:
+    dashboard_apps:
+      name: 'Jëfandikuwaay tableau de bord'
+      description: 'Dashboard Apps allow you to create and embed applications that display user information, orders, or payment history, providing more context to your customer support agents.'
+    dyte:
+      name: 'Dyte'
+      short_description: 'Taambalee appels video/voix ak clients yi ci Gaynde Chat.'
+      description: 'Dyte mooy ab produit bu yokk audio ak vidéo ci sa jëfandikuwaay bi. Ak intégration bii, agents yi mën nañu taambalee appels ak clients yi ci Gaynde Chat.'
+      meeting_name: '%{agent_name} taambalee na ab réunion'
+    slack:
+      name: 'Slack'
+      short_description: 'Jël notifications te tontu ci waxtaan yi ci Slack.'
+      description: "Intégrer Gaynde Chat ak Slack ngir sa ekip di nekk ci biir. Intégration bii di la jox notifications ngir waxtaan yu bees te mën tontu ci Slack."
+    webhooks:
+      name: 'Webhooks'
+      description: 'Événements webhook di la jox yeesal yi ci compte Gaynde Chat bi. Mën nga tànnal événements yi la bëgg, Gaynde Chat di la yonnee callbacks HTTP.'
+    dialogflow:
+      name: 'Dialogflow'
+      short_description: 'Sos chatbots ngir tontu laaj yi laata di yonnee ci agents yi.'
+      description: 'Sos chatbots ak Dialogflow te yokk ko ci sa boîte de réception. Bots yii mën nañu tontu laaj yi njëk laata di yonnee ci agent.'
+    google_translate:
+      name: 'Google Translate'
+      short_description: 'Tekki bataaxal yi client yi ci agents yi.'
+      description: "Yokk Google Translate ngir ndimbal agents yi tekki bataaxal yi client yi. Intégration bii di na xam lakk bi te soppi ko ci lakk bu agent bi."
+    openai:
+      name: 'OpenAI'
+      short_description: 'IA ngir tontu, résumé ak yeesal bataaxal yi.'
+      description: 'Jëfandikool OpenAI ngir tontu, résumé, soppi bataaxal yi ak classification.'
+    linear:
+      name: 'Linear'
+      short_description: 'Sos te lier issues Linear ci waxtaan yi.'
+      description: 'Sos issues ci Linear ci waxtaan bi. Walla lier issues Linear yu am ba noppi.'
+    notion:
+      name: 'Notion'
+      short_description: 'Yokk bases de données, documents ak pages ak Captain.'
+      description: 'Lier sa Notion workspace ngir Captain mën jël informations ci sa bases de données, documents ak pages.'
+    shopify:
+      name: 'Shopify'
+      short_description: 'Jël détails commandes ak données clients ci sa boutique Shopify.'
+      description: 'Lier sa boutique Shopify ngir jël détails commandes, informations clients ak données produits ci waxtaan yi.'
+    leadsquared:
+      name: 'LeadSquared'
+      short_description: 'Synchroniser contacts ak waxtaan yi ak LeadSquared CRM.'
+      description: "Synchroniser contacts ak waxtaan yi ak LeadSquared CRM. Intégration bii di sos prospects ci LeadSquared bu contacts yu bees dugg, te enregistrer activité waxtaan yi."
+  captain:
+    copilot_message_required: Bataaxal bi dafa soxla
+    copilot_error: 'Lier ab assistant ci boîte bii ngir jëfandikoo Copilot'
+    copilot_limit: 'Crédits Copilot yi jeex nañu. Mën nga jënd ci section facturation bi.'
+    copilot:
+      using_tool: 'Jëfandikoo outil %{function_name}'
+      completed_tool_call: 'Jeexal na %{function_name}'
+      invalid_tool_call: 'Appel outil bu baaxul'
+      tool_not_available: 'Outil bi amul'
+    documents:
+      limit_exceeded: 'Limite documents bi dëpp na'
+      pdf_format_error: 'wàrr na nekk ab dossier PDF'
+      pdf_size_error: 'wàrr na nekk lu woyof 10MB'
+      pdf_upload_failed: 'Yonnee PDF bi ci OpenAI doxul'
+      pdf_upload_success: 'PDF bi yonnee na ci jafe ak file_id: %{file_id}'
+      pdf_processing_failed: 'Traiter PDF %{document_id} doxul: %{error}'
+      pdf_processing_success: 'PDF %{document_id} traiter na ci jafe'
+      faq_generation_complete: 'Sos FAQ jeex na. Total FAQs: %{count}'
+      using_paginated_faq: 'Jëfandikoo paginated FAQ ngir document %{document_id}'
+      using_standard_faq: 'Jëfandikoo standard FAQ ngir document %{document_id}'
+      response_creation_error: 'Njuumte ci sos réponse: %{error}'
+      missing_openai_file_id: 'Document bi soxla openai_file_id ngir traitement paginé'
+      openai_api_error: 'Njuumte OpenAI API: %{error}'
+      starting_paginated_faq: 'Taambalee paginated FAQ (%{pages_per_chunk} pages par chunk)'
+      stopping_faq_generation: 'Taxawal traitement bi. Ngir: %{reason}'
+      paginated_faq_complete: 'Paginated FAQ jeex na. Total FAQs: %{total_faqs}, Pages: %{pages_processed}'
+      processing_pages: 'Traiter pages %{start}-%{end} (itération %{iteration})'
+      chunk_generated: 'Chunk sos na %{chunk_faqs} FAQs. Total: %{total_faqs}'
+      page_processing_error: 'Njuumte ci traiter pages %{start}-%{end}: %{error}'
+    custom_tool:
+      slug_generation_failed: 'Mënu ko sos ab slug bu nekk benn'
+  public_portal:
+    search:
+      search_placeholder: Wut ab xebaar ci titre walla contenu...
+      empty_placeholder: Dara gisul ci.
+      loading_placeholder: Yàgg naa di wut...
+      results_title: Résultats yi
+    toc_header: 'Ci xët bii'
+    hero:
+      sub_title: Wut xebaar yi fii walla xool catégories yi ci suuf.
+    common:
+      home: Kër gi
+      last_updated_on: Yeesal bi mujj ci %{last_updated_on}
+      view_all_articles: Xool lépp
+      article: xebaar
+      articles: xebaar yi
+      author: bindkat
+      authors: bindkat yi
+      other: beneen
+      others: yeneen
+      by: Ci
+      no_articles: Amul xebaar fii
+    footer:
+      made_with: Def ak
+    header:
+      go_to_homepage: Site internet
+      visit_website: Xool site bi
+      appearance:
+        system: Système
+        light: Leer
+        dark: Lëndëm
+      featured_articles: Xebaar yi gëna am solo
+      uncategorized: Amul catégorie
+    404:
+      title: Xët bi gisul
+      description: Gisu nu xët bi ngay wut.
+      back_to_home: Dellu ci kër gi
+  slack_unfurl:
+    fields:
+      name: Tur
+      email: Email
+      phone_number: Telefon
+      company_name: Société
+      inbox_name: Turu boîte bi
+      inbox_type: Xeeti boîte bi
+    button: Ubbi waxtaan bi
+  time_units:
+    days:
+      one: '%{count} fan'
+      other: '%{count} fan'
+    hours:
+      one: '%{count} waxtu'
+      other: '%{count} waxtu'
+    minutes:
+      one: '%{count} minute'
+      other: '%{count} minute'
+    seconds:
+      one: '%{count} seconde'
+      other: '%{count} seconde'
+  automation:
+    system_name: "Système d'automatisation"
+  crm:
+    no_message: 'Amul bataaxal ci waxtaan bi'
+    attachment: '[Pièce jointe: %{type}]'
+    no_content: '[Amul contenu]'
+    created_activity: |
+      Waxtaan bu bees taambalee na ci %{brand_name}
+
+      Canal: %{channel_info}
+      Sorlu ci: %{formatted_creation_time}
+      ID waxtaan bi: %{display_id}
+      Xool ci %{brand_name}: %{url}
+    transcript_activity: |
+      Transcript waxtaan bi dale %{brand_name}
+
+      Canal: %{channel_info}
+      ID waxtaan bi: %{display_id}
+      Xool ci %{brand_name}: %{url}
+
+      Transcript:
+      %{format_messages}
+  agent_capacity_policy:
+    inbox_already_assigned: 'Boîte bi assigné na ba noppi ci politique bii'
+  portals:
+    send_instructions:
+      email_required: "Email dafa soxla"
+      invalid_email_format: 'Format email bu baaxul'
+      custom_domain_not_configured: 'Domaine personnalisé amul ci'
+      instructions_sent_successfully: 'Instructions yonnee na ci jafe'
+      subject: 'Jeexal configuration %{custom_domain}'
+    ssl_status:
+      custom_domain_not_configured: 'Domaine personnalisé amul ci'
